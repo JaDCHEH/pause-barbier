@@ -24,14 +24,14 @@ export default function Home() {
           preload
           className="h-auto w-[min(78vw,560px)] drop-shadow-[0_2px_24px_rgba(250,250,248,0.8)]"
         />
-        {/* Small frosted panel: keeps the links legible over the dark chairs without washing the photo. */}
-        <div className="mt-10 flex flex-col items-center gap-4 bg-paper/80 px-8 py-5 backdrop-blur-sm">
+        {/* White text with a soft dark shadow reads over the black chairs without any box or overlay. */}
+        <div className="mt-12 flex flex-col items-center gap-5 text-white [text-shadow:0_0_3px_rgba(0,0,0,0.85),0_1px_12px_rgba(0,0,0,0.55)]">
           <nav className="flex items-center gap-6 text-xs font-medium uppercase tracking-[0.42em] md:text-sm">
             <Link href="/menu" className="link-underline pb-1">{t.nav.menu}</Link>
-            <span className="text-ink/50">—</span>
+            <span className="text-white/70">—</span>
             <Link href="/reserver" className="link-underline pb-1">{t.nav.book}</Link>
           </nav>
-          <LanguageToggle />
+          <LanguageToggle onPhoto />
         </div>
       </div>
 
