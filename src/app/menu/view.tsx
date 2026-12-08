@@ -22,7 +22,7 @@ function Card({
   sizes: string;
 }) {
   return (
-    <Link href={href} className={`group relative block h-[50svh] overflow-hidden ${className}`}>
+    <Link href={href} className={`group relative block h-[38svh] overflow-hidden ${className}`}>
       <Image
         src={src}
         alt=""
@@ -59,14 +59,14 @@ export function MenuView() {
         </div>
       </div>
 
-      <nav className="grid gap-2 px-2">
-        <div className="grid gap-2 md:h-[85svh] md:grid-cols-2 md:grid-rows-2">
-          <Card href="/reserver" label={m.book} src="/images/salon.jpg" sizes="(min-width: 768px) 50vw, 100vw" className="md:row-span-2 md:h-auto" />
-          <Card href="/services" label={m.services} src="/images/coupe.jpg" sizes="(min-width: 768px) 50vw, 100vw" className="md:h-auto" imgClass="object-[center_30%]" />
-          <Card href="/notre-art" label={m.craft} src="/images/barbe.jpg" sizes="(min-width: 768px) 50vw, 100vw" className="md:h-auto" />
+      <nav className="mx-auto grid w-full max-w-5xl gap-2 px-6 md:px-10">
+        <div className="grid gap-2 md:h-[60svh] md:max-h-[560px] md:grid-cols-2 md:grid-rows-2">
+          <Card href="/reserver" label={m.book} src="/images/salon.jpg" sizes="(min-width: 768px) 512px, 100vw" className="md:row-span-2 md:h-auto" />
+          <Card href="/services" label={m.services} src="/images/coupe.jpg" sizes="(min-width: 768px) 512px, 100vw" className="md:h-auto" imgClass="object-[center_30%]" />
+          <Card href="/notre-art" label={m.craft} src="/images/barbe.jpg" sizes="(min-width: 768px) 512px, 100vw" className="md:h-auto" />
         </div>
-        <Card href="/lookbook" label={m.lookbook} src="/images/coupe.jpg" sizes="100vw" className="md:h-[55svh]" imgClass="object-[center_30%] grayscale" />
-        <Card href="/contact" label={m.contact} src="/images/salon.jpg" sizes="100vw" className="md:h-[45svh]" imgClass="object-[center_65%] grayscale" />
+        <Card href="/lookbook" label={m.lookbook} src="/images/coupe.jpg" sizes="(min-width: 768px) 1024px, 100vw" className="md:h-[34svh] md:max-h-[320px]" imgClass="object-[center_30%] grayscale" />
+        <Card href="/contact" label={m.contact} src="/images/salon.jpg" sizes="(min-width: 768px) 1024px, 100vw" className="md:h-[34svh] md:max-h-[320px]" imgClass="object-[center_65%] grayscale" />
       </nav>
 
       <div className="grid gap-1 px-6 py-8 text-center text-sm text-muted md:px-10">
