@@ -18,3 +18,7 @@ All business details (address, phone, hours, prices) are placeholders in `src/li
 npm install
 npm run dev   # http://localhost:3000
 ```
+
+## Deployment
+
+Deployed on Vercel from the `main` branch. Every push to `main` triggers a new deploy.
