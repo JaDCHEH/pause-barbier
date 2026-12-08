@@ -33,7 +33,7 @@ const fr = {
   services: {
     eyebrow: "Services & tarifs",
     title: "Services",
-    intro: "Chaque service commence par une conversation. On écoute, on conseille, puis on prend le temps de bien faire.",
+    intro: "Chaque service commence par une conversation : on vous écoute et on vous conseille avant de commencer.",
     taxes: "Tarifs indicatifs, taxes en sus.",
     groups: [
       {
@@ -67,16 +67,16 @@ const fr = {
     eyebrow: "Notre art",
     title: "Le métier",
     imageAlt: "Un barbier taille la barbe d'un client",
-    kicker: "Depuis toujours, un métier de patience",
+    kicker: "Le salon",
     heading: "Un barbier de quartier,",
-    headingEm: "fait avec soin.",
+    headingEm: "à Montréal.",
     paragraphs: [
-      "Pause Barbier est né d'une idée simple : offrir aux gens un moment pour eux. Un fauteuil confortable, une équipe qui connaît son métier et une ambiance où l'on a envie de revenir.",
-      "Texte de présentation à venir. Cette section racontera l'histoire du salon, son équipe et ce qui le rend unique dans le quartier.",
+      "Pause Barbier veut offrir à chaque client un moment pour lui, dans un fauteuil confortable, avec une équipe qui connaît son métier.",
+      "Texte de présentation à venir : l'histoire du salon et de son équipe.",
     ],
     values: [
-      { n: "01", title: "Le geste", text: "Ciseaux, tondeuse et rasoir droit. Des techniques classiques, travaillées avec précision et sans raccourci." },
-      { n: "02", title: "Le temps", text: "Pas de chaîne de montage. Chaque rendez-vous laisse la place à une vraie consultation et à la finition." },
+      { n: "01", title: "Le geste", text: "Ciseaux, tondeuse et rasoir droit, selon les techniques classiques du métier." },
+      { n: "02", title: "Le temps", text: "Chaque rendez-vous prévoit le temps de discuter avant de commencer, et celui de soigner la finition." },
       { n: "03", title: "Le lieu", text: "Marbre noir, lumière blanche et verdure. Un espace calme où l'on vient autant pour la coupe que pour la pause." },
     ],
     quote: "« Une bonne coupe, c'est une demi-heure de calme et trois semaines de confiance. »",
@@ -103,7 +103,8 @@ const fr = {
       "Choisissez un service, un barbier et un moment. La réservation en ligne arrive bientôt. D'ici là, appelez-nous ou passez au salon.",
     steps: { service: "Service", barber: "Barbier", date: "Date", time: "Heure" },
     barbers: ["Peu importe", "Barbier 1", "Barbier 2", "Barbier 3"],
-    days: ["Mar 15", "Mer 16", "Jeu 17", "Ven 18", "Sam 19"],
+    days: ["mar. 15", "mer. 16", "jeu. 17", "ven. 18", "sam. 19"],
+    times: ["10 h", "11 h", "13 h 30", "15 h", "16 h 30", "18 h"],
     confirm: "Confirmer",
     demo: "Démo : la réservation en ligne sera bientôt disponible. Aucune demande n'a été envoyée.",
   },
@@ -158,7 +159,7 @@ const en: Dict = {
   services: {
     eyebrow: "Services & prices",
     title: "Services",
-    intro: "Every service starts with a conversation. We listen, we advise, then we take the time to do it right.",
+    intro: "Every service starts with a conversation: we listen and advise you before we begin.",
     taxes: "Prices are a guide, taxes extra.",
     groups: [
       {
@@ -192,16 +193,16 @@ const en: Dict = {
     eyebrow: "Our craft",
     title: "The craft",
     imageAlt: "A barber trimming a client's beard",
-    kicker: "A trade built on patience",
+    kicker: "The shop",
     heading: "A neighbourhood barber,",
-    headingEm: "made with care.",
+    headingEm: "in Montréal.",
     paragraphs: [
-      "Pause Barbier started with a simple idea: give people a moment for themselves. A comfortable chair, a team that knows its trade and a place you want to come back to.",
-      "About text coming soon. This section will tell the story of the shop, its team and what makes it unique in the neighbourhood.",
+      "Pause Barbier gives every client a moment for themselves, in a comfortable chair, with a team that knows its trade.",
+      "About text coming soon: the story of the shop and its team.",
     ],
     values: [
-      { n: "01", title: "The hand", text: "Scissors, clippers and straight razor. Classic techniques, done with precision and no shortcuts." },
-      { n: "02", title: "The time", text: "No assembly line. Every appointment leaves room for a real consultation and a proper finish." },
+      { n: "01", title: "The hand", text: "Scissors, clippers and straight razor, using the classic techniques of the trade." },
+      { n: "02", title: "The time", text: "Every appointment leaves time to talk before we start, and time to get the finish right." },
       { n: "03", title: "The place", text: "Black marble, white light and greenery. A calm space you visit as much for the break as for the cut." },
     ],
     quote: "“A good haircut is half an hour of calm and three weeks of confidence.”",
@@ -228,6 +229,7 @@ const en: Dict = {
     steps: { service: "Service", barber: "Barber", date: "Date", time: "Time" },
     barbers: ["Any barber", "Barber 1", "Barber 2", "Barber 3"],
     days: ["Tue 15", "Wed 16", "Thu 17", "Fri 18", "Sat 19"],
+    times: ["10:00 AM", "11:00 AM", "1:30 PM", "3:00 PM", "4:30 PM", "6:00 PM"],
     confirm: "Confirm",
     demo: "Demo: online booking will be available soon. No request was sent.",
   },

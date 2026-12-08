@@ -5,7 +5,6 @@ import { useLang } from "@/lib/i18n";
 
 // Visual-only booking flow for the demo. Nothing is sent anywhere.
 // Selections are stored as indexes so they survive a language switch.
-const times = ["10:00", "11:00", "13:30", "15:00", "16:30", "18:00"];
 
 function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
@@ -64,14 +63,14 @@ export function BookingPreview() {
       </Step>
       <Step n="04" title={b.steps.time}>
         <div className="flex flex-wrap gap-2">
-          {times.map((x, i) => <Chip key={x} active={i === time} onClick={() => setTime(i)}>{x}</Chip>)}
+          {b.times.map((x, i) => <Chip key={x} active={i === time} onClick={() => setTime(i)}>{x}</Chip>)}
         </div>
       </Step>
 
       <div className="mt-10 flex flex-col gap-6 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
         <div className="text-sm text-ink/65">
           <p className="font-serif text-2xl text-ink">{current.name}</p>
-          <p className="mt-1">{b.barbers[barber]} · {b.days[day]} · {times[time]} · {current.price} $</p>
+          <p className="mt-1">{b.barbers[barber]} · {b.days[day]} · {b.times[time]} · {current.price} $</p>
         </div>
         <button
           type="button"
